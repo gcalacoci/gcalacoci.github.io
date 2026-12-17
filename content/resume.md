@@ -3,7 +3,7 @@ title: Resume
 description: "Giulio Calacoci, Principal Software Engineer: experience, open source, talks and skills."
 ---
 
-[Download the PDF](/cv/giulio-calacoci-cv.pdf) · last updated October 2026
+[Download the PDF](/cv/giulio-calacoci-cv.pdf) · last updated October 2026 · [Versione italiana](/resume/it/)
 
 **Principal Software Engineer · Tech Lead · AI Agent Infrastructure, PostgreSQL, Platform Engineering**
 
