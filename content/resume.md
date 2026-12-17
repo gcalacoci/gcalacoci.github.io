@@ -148,7 +148,7 @@ Joined through EDB's acquisition of 2ndQuadrant.
 
 - **PostgreSQL:** high availability, replication, failover, backup and point-in-time
   recovery, disaster recovery, performance tuning, roles, grants and RLS
-- **Platform:** Kubernetes (hands-on), Terraform, Helm, GitHub
+- **Platform:** Kubernetes in architecture and development work, Terraform, Helm, GitHub
   Actions, Jenkins, CI/CD and release automation, Docker and Docker Compose, Linux; AWS (EC2, S3, IAM, VPC,
   ECR, RDS, Lambda, CloudWatch, App Runner; wide hands-on use); monitoring with Nagios,
   Zabbix, Grafana, some Prometheus
